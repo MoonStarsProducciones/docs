@@ -7,7 +7,7 @@ import { defineConfig, fontProviders } from 'astro/config'
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://docs.flock.space',
+  site: 'https://docs.moonlight-station.com.br',
 
   fonts: [
     {
@@ -35,21 +35,21 @@ export default defineConfig({
   integrations: [
     react(),
     starlight({
-      title: 'Flock Station',
+      title: 'Moonlight Station',
       description:
-        'Documentação do Flock Station, um fork de Space Station 14: convenções de código, diretrizes de pull request e organização da base de código.',
+        'Documentação do Moonlight Station, um fork de Space Station 14: convenções de código, diretrizes de pull request e organização da base de código.',
       customCss: ['./src/styles/globals.css'],
       locales: {
         root: { label: 'Português (Brasil)', lang: 'pt-BR' },
       },
       editLink: {
-        baseUrl: 'https://github.com/Flock-Space/docs.flock.space/edit/main/',
+        baseUrl: 'https://github.com/MoonStarsProducciones/docs/edit/main/',
       },
       social: [
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/Flock-Space/docs.flock.space',
+          href: 'https://github.com/MoonStarsProducciones/docs',
         },
       ],
       sidebar: [

@@ -1,10 +1,10 @@
-# docs.flock.space
+# Moonlight Station docs
 
-Documentation for **Flock Station**, a [Space Station 14](https://github.com/space-wizards/space-station-14)
-fork. Published at <https://docs.flock.space/>.
+Documentation for **Moonlight Station**, a [Space Station 14](https://github.com/space-wizards/space-station-14)
+fork. Published at <https://docs.moonlight-station.com.br/>.
 
 This site is a mirror of the parts of the [Space Wizards Development
-Wiki](https://docs.spacestation14.com/) that Flock Station maintains itself, plus anything that only
+Wiki](https://docs.spacestation14.com/) that Moonlight Station maintains itself, plus anything that only
 makes sense for the fork. Upstream is still the reference for engine, tooling and general development
 topics.
 

@@ -1,6 +1,6 @@
 ---
 title: Convenções
-description: As convenções de código que o Flock Station espera, cobrindo regras gerais de programação e regras específicas da base de código.
+description: As convenções de código que o Moonlight Station espera, cobrindo regras gerais de programação e regras específicas da base de código.
 ---
 
 Existem infinitas formas de programar a mesma coisa, mas algumas delas farão com que o seu PR seja rejeitado.
