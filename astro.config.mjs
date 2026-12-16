@@ -2,6 +2,7 @@
 import react from '@astrojs/react'
 import starlight from '@astrojs/starlight'
 import tailwindcss from '@tailwindcss/vite'
+import starlightThemeTerminal from 'starlight-theme-terminal'
 
 import { defineConfig, fontProviders } from 'astro/config'
 
@@ -35,6 +36,7 @@ export default defineConfig({
   integrations: [
     react(),
     starlight({
+      plugins: [starlightThemeTerminal()],
       title: 'Moonlight Station',
       description:
         'Documentação do Moonlight Station, um fork de Space Station 14: convenções de código, diretrizes de pull request e organização da base de código.',
