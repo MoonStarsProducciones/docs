@@ -2,9 +2,9 @@
 import react from '@astrojs/react'
 import starlight from '@astrojs/starlight'
 import tailwindcss from '@tailwindcss/vite'
-import starlightThemeTerminal from 'starlight-theme-terminal'
 
 import { defineConfig, fontProviders } from 'astro/config'
+import starlightThemeTerminal from 'starlight-theme-terminal'
 
 // https://astro.build/config
 export default defineConfig({
