@@ -1,3 +1,5 @@
+@layer base, components, utilities, starlight, terminal, overrides;
+
 @import 'tailwindcss/theme.css' layer(theme);
 @import 'tailwindcss/utilities.css' layer(utilities);
 @import './theme.css';
